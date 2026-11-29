@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "GatherLite";
-  version = "GatherLite 8.4.18";
+  version = "GatherLite 8.4.19";
   curseforgeProjectId = 334918;
-  url = "https://edge.forgecdn.net/files/9844/776/GatherLite-8.4.18.zip";
-  sha256 = "0l1hl8xbi7vxnm01axf3b413x9cxcyj0sx57glf68mrx93gn2zi6";
+  url = "https://edge.forgecdn.net/files/9886/61/GatherLite-8.4.19.zip";
+  sha256 = "0qp6rm2k9n44i710m96wfgsy2i0j49f1xmv0zkkknd3ndq2byrlb";
 }
