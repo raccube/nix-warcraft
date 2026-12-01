@@ -2,7 +2,7 @@
 zipAddon {
   name = "Oilvl";
   curseforgeProjectId = 86005;
-  version = "Oilvl12.1.5.10";
-  url = "https://edge.forgecdn.net/files/9320/187/Oilvl12.1.5.10.zip";
-  sha256 = "18cx5m5smw6d3zhcx7qalh5w3zp803lm29g51xgw4hhkw6dqy32v";
+  version = "Oilvl12.1.5.12";
+  url = "https://edge.forgecdn.net/files/9946/238/Oilvl12.1.5.12.zip";
+  sha256 = "1a5yx4rg7l3s3b4mm41bllnfhs1fh0n69m1h4pxp3hpyzkmvln35";
 }

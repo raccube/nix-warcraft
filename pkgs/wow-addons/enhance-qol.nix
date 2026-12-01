@@ -2,7 +2,7 @@
 zipAddon {
   name = "EnhanceQoL";
   curseforgeProjectId = 1076354;
-  url = "https://edge.forgecdn.net/files/9865/347/EnhanceQoL-13.25.0.zip";
-  sha256 = "0ndv7rcnm4f0a5s680w4j3am63qphs159bzvz3nzbbhks14yv469";
-  version = "13.25.0";
+  url = "https://edge.forgecdn.net/files/9945/226/EnhanceQoL-13.26.0.zip";
+  sha256 = "0i7hv95d7mxax2y1yfvwssxy0r9h5ys4bzj7n1vhd43f1fwby52z";
+  version = "13.26.0";
 }
