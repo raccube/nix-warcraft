@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "Angleur";
   owner = "LegolandoBloom";
   repo = "Angleur";
-  rev = "Angleur-2.9.82-ToggleEquipmentColdFix";
-  asset = "Angleur-Angleur-2.9.82-ToggleEquipmentColdFix.zip";
-  sha256 = "0n7af4pwbjzxrb52cs9kqzcrv6pigg9gjzcg95yh6bsbgm0v4w2r";
+  rev = "2.9.83";
+  asset = "Angleur-2.9.83.zip";
+  sha256 = "0slckv9bx8mf0hgq09yqda9ks98vv2q6zz4c0r5fv6fq5m6yybly";
   subdir = "Angleur";
 }
