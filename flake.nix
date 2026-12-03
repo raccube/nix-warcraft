@@ -7,11 +7,27 @@
     proton-ge-nix.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = {nixpkgs, ...}: let
+  outputs = {
+    nixpkgs,
+    proton-ge-nix,
+    ...
+  }: let
     systems = ["x86_64-linux" "aarch64-linux" "aarch64-darwin"];
     forAllSystems = nixpkgs.lib.genAttrs systems;
   in {
-    homeManagerModules.default = ./modules/wow;
+    homeManagerModules.default = {
+      lib,
+      pkgs,
+      ...
+    }: {
+      imports = [./modules/wow];
+
+      programs.wow.protonPackage = lib.mkDefault (
+        if pkgs.stdenv.hostPlatform.isLinux
+        then proton-ge-nix.packages.${pkgs.stdenv.hostPlatform.system}.v11.steamcompattool or null
+        else null
+      );
+    };
 
     overlays.default = final: prev: {
       wow-addons = import ./pkgs/wow-addons {pkgs = final;};

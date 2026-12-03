@@ -2,7 +2,6 @@
   lib,
   pkgs,
   osConfig,
-  inputs,
   ...
 }: let
   toTitleCase = str: let
@@ -87,7 +86,7 @@ in {
 
     protonPackage = lib.mkOption {
       type = lib.types.nullOr lib.types.package;
-      default = inputs.proton-ge-nix.packages.${pkgs.stdenv.hostPlatform.system}.v11.steamcompattool;
+      default = null;
       description = "Proton package used to run World of Warcraft.";
     };
 
