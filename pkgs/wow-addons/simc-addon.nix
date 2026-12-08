@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "Simulationcraft";
   owner = "simulationcraft";
   repo = "simc-addon";
-  rev = "12.1.5-05";
-  asset = "Simulationcraft-12.1.5-05.zip";
-  sha256 = "020ckgfkjk8sxr9yqxwi53vf72gvgzj025x2bi8bqs42grnza5vk";
+  rev = "12.1.7-01";
+  asset = "Simulationcraft-12.1.7-01.zip";
+  sha256 = "1275ky8jqwdzyq8dfrvm65cxxsmaly8k5hgfjlgdijncgj7clidr";
   subdir = "Simulationcraft";
 }

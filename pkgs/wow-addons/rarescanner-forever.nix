@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "RareScanner";
-  version = "RareScanner_FOREVER_1.60.1.18";
+  version = "RareScanner_FOREVER_1.60.1.19";
   curseforgeProjectId = 84208;
-  url = "https://edge.forgecdn.net/files/10081/898/RareScanner_FOREVER_1.60.1.18.zip";
-  sha256 = "1jvj12c8zjsvg70gq9hrvcp1k1s71ahcavilvhqla9fn8fhzikdf";
+  url = "https://edge.forgecdn.net/files/10132/341/RareScanner_FOREVER_1.60.1.19.zip";
+  sha256 = "0pmlpwb0v5zb81p507b02756am2z1ccbbfplmhc0y0vqr3sga9fv";
 }
