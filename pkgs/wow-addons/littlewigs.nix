@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "LittleWigs";
   owner = "BigWigsMods";
   repo = "LittleWigs";
-  rev = "v12.1.27";
-  asset = "LittleWigs-v12.1.27.zip";
-  sha256 = "1bmgav2z7q4fnzxyn3mxmacz2r2n0hgih4gjsjzyhkj8bri9i13l";
+  rev = "v12.1.29";
+  asset = "LittleWigs-v12.1.29.zip";
+  sha256 = "10wwhgm1fxc2x7s0128laml3pc2w09rbf8vpjqnmla6a1hs0a9pz";
   subdir = "LittleWigs";
 }

@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "Questie";
-  version = "v12.18.0";
+  version = "v12.19.0";
   curseforgeProjectId = 334372;
-  url = "https://edge.forgecdn.net/files/9980/54/Questie-v12.18.0.zip";
-  sha256 = "0vb6f3fy9hhn26lfqv2akm2w46h93694v7j0gj7rcn9i3425bgg8";
+  url = "https://edge.forgecdn.net/files/10163/553/Questie-v12.19.0.zip";
+  sha256 = "04ji1cnzgla55929jfk4j4pc9281b1vyc6v3z4nrl1pkj7ivjydk";
 }

@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "Syndicator";
-  version = "294";
+  version = "295";
   curseforgeProjectId = 988370;
-  url = "https://edge.forgecdn.net/files/9950/257/Syndicator-294.zip";
-  sha256 = "1x9656vxxwwi067lnw1c966q7gi1rq2ag3m9iqwww4awvbrk92rw";
+  url = "https://edge.forgecdn.net/files/10138/508/Syndicator-295.zip";
+  sha256 = "0pcpmn0p9892san3hbl78izw4qm97872rabjfv8dasiqa2xlvczd";
 }

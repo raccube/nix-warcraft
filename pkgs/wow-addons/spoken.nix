@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "Spoken";
-  version = "Spoken 3.13.2";
+  version = "Spoken 3.14.0";
   curseforgeProjectId = 1700375;
-  url = "https://edge.forgecdn.net/files/9853/982/Spoken-3.13.2.zip";
-  sha256 = "1d1pq7fffivy1k3ngys2kli7yd1881kzzx5drasr65c938hxa4xm";
+  url = "https://edge.forgecdn.net/files/10145/641/Spoken-3.14.0.zip";
+  sha256 = "1v0c22mh1py546sr3zpr8541dgsa1lr19diili1p3kk95992a1dl";
 }
