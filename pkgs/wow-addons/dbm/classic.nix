@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "DBM-Vanilla_SoD";
   owner = "DeadlyBossMods";
   repo = "DBM-Vanilla";
-  rev = "r839";
-  asset = "DBM-Vanilla_Forever-r839.zip";
-  sha256 = "1hs962kv5mkpys8hnb9gnrnrlpip98xrx7id6wmwl0sznyn94ng5";
+  rev = "r840";
+  asset = "DBM-Vanilla_Forever-r840.zip";
+  sha256 = "0b03r5qw0i4k8fwfh6z50gsf6r0g39q8j1k2j13zajjh8yhg539j";
   subdir = ".";
 }
