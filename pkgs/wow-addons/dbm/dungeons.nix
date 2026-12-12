@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "DBM-Dungeons";
   owner = "DeadlyBossMods";
   repo = "DeadlyBossMods";
-  rev = "12.1.27";
-  asset = "DBM-Core-12.1.27.zip";
-  sha256 = "1jg53jmjnhwi4gmls9qf76s5m983cva5w31mcrrc4fbg00ykrf1n";
+  rev = "12.1.28";
+  asset = "DBM-Core-12.1.28.zip";
+  sha256 = "04wha3z57sj32bpvyn4g6n9j845q0dsbvm9snzfs794qg3al4077";
   subdir = ".";
 }

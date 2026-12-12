@@ -2,7 +2,7 @@
 zipAddon {
   name = "OPie";
   curseforgeProjectId = 19406;
-  version = "8.10.5a";
-  url = "https://edge.forgecdn.net/files/9948/264/OPie-8.10.5a.zip";
-  sha256 = "0kmw4aqs7z6n0r3yn84ns4aliwccch914nmlbmb86anrpj5j68d7";
+  version = "8.10.6";
+  url = "https://edge.forgecdn.net/files/10225/919/OPie-8.10.6.zip";
+  sha256 = "1k54r4k4mck630jrkpjqxba7i93a171ls7xs6gbisnrnw1ic4ci3";
 }
