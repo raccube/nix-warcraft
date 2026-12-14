@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "CraftSim";
   owner = "derfloh205";
   repo = "CraftSim";
-  rev = "27.0.7";
-  asset = "CraftSim-27.0.7.zip";
-  sha256 = "0vjx428ybiv41zqq6hyppgyh1i1y4cmbbk09s2far6z52ixkvff2";
+  rev = "27.0.10";
+  asset = "CraftSim-27.0.10.zip";
+  sha256 = "1xyb48pjwy75bzimjpyds29hqd2p3fq3i70hfa0lwl9c1pxv9sw2";
   subdir = "CraftSim";
 }

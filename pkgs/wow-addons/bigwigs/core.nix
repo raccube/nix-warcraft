@@ -1,7 +1,7 @@
 {zipAddon, ...}:
 zipAddon {
   name = "BigWigs";
-  version = "430.1";
-  url = "https://github.com/BigWigsMods/BigWigs/releases/download/v430.1/BigWigs-v430.1.zip";
-  sha256 = "0hvdx7s638mxv0afsqsfh6x187cqr6zmqv1ijn4s1rbi103c88l9";
+  version = "431.1";
+  url = "https://github.com/BigWigsMods/BigWigs/releases/download/v431.1/BigWigs-v431.1.zip";
+  sha256 = "1mpkglwfq4p2kl6f6manvmv100spc6yf6c1qqvlqibqayv0i481h";
 }
