@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "EllesmereUI";
-  version = "v10.1.3";
+  version = "v10.1.4";
   curseforgeProjectId = 1477613;
-  url = "https://edge.forgecdn.net/files/10244/437/EllesmereUI-v10.1.3.zip";
-  sha256 = "1053bvxadyc3hrz5qbjbyp2n0gcx411c7kznpgl4c9lkb8ma7lvq";
+  url = "https://edge.forgecdn.net/files/10323/420/EllesmereUI-v10.1.4.zip";
+  sha256 = "1lsg9rmfg7mw7na18yxm8rddyn8wsvcm7g8vvrxahkgs63s97dlb";
 }
