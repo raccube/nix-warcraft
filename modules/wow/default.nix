@@ -163,7 +163,7 @@
 
   wowWtfWatcherScript = pkgs.writeShellApplication {
     name = "wow-wtf-watcher";
-    runtimeInputs = lib.optional pkgs.stdenv.hostPlatform.isLinux pkgs.procps;
+    runtimeInputs = lib.optionals pkgs.stdenv.hostPlatform.isLinux [pkgs.gamemode pkgs.procps];
     text = ''
       while true; do
         until pgrep -f '${cfg.wtfSync.processPattern}' > /dev/null 2>&1; do
@@ -172,8 +172,14 @@
 
         echo "WoW started, monitoring for exit..."
         pid=$(pgrep -f '${cfg.wtfSync.processPattern}')
-        echo "Enabling gamemode for $pid"
-        gamemoded --request="$pid"
+
+        # gamemoded is Linux only. Skip setup on other platforms.
+        if command -v gamemoded >/dev/null 2>&1; then
+          echo "Enabling gamemode for $pid"
+          gamemoded --request="$pid" || echo "gamemode request failed for $pid"
+        else
+          echo "gamemoded not found, skipping gamemode setup"
+        fi
 
         while pgrep -f '${cfg.wtfSync.processPattern}' > /dev/null 2>&1; do
           sleep 10
