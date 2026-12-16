@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "idTip";
   owner = "silverwind";
   repo = "idTip";
-  rev = "12.1.11";
-  asset = "idTip-12.1.11.zip";
-  sha256 = "1d12bkzs47p56ms3y9i5mfnkm4x3318is7qgjd9nh8mhxh755zz2";
+  rev = "12.1.12";
+  asset = "idTip-12.1.12.zip";
+  sha256 = "19w6cr5294vl0qfpy69zp9n5mr5r9kh1ab0cac7kack785cmnb9m";
   subdir = "idTip";
 }
