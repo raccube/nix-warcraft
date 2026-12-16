@@ -86,11 +86,15 @@
           git commit -m "Add .gitignore"
         fi
 
+        # If the remote branch doesn't exist yet then skip rebasing, as the pull
+        # will error due to lack of a ref. The branch will be created with an
+        # initial commit later during push.
+        remote_branch_exists=true
         if ! git fetch origin ${cfg.wtfSync.branch}; then
-          notify_failure "Could not fetch $version branch ${cfg.wtfSync.branch}."
-          return 1
+          echo "No ${cfg.wtfSync.branch} branch on the remote yet; it will be created on push."
+          remote_branch_exists=false
         fi
-        if git rev-parse --verify origin/${cfg.wtfSync.branch} &>/dev/null; then
+        if [ "$remote_branch_exists" = true ]; then
           if ! git rebase --autostash origin/${cfg.wtfSync.branch}; then
             notify_failure "A merge conflict needs resolving in $WTF_DIR. Run wow-wtf-resolve."
             return 1
@@ -105,7 +109,7 @@
         if ! git diff --staged --quiet; then
           git commit -m "WTF sync from $version on $(hostname) at $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
         fi
-        if [ "$(git rev-list --count origin/${cfg.wtfSync.branch}..HEAD)" -gt 0 ]; then
+        if [ "$remote_branch_exists" = false ] || [ "$(git rev-list --count origin/${cfg.wtfSync.branch}..HEAD)" -gt 0 ]; then
           git push -u origin ${cfg.wtfSync.branch}
         fi
       }
