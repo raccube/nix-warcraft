@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "WhatsTraining";
   owner = "fusionpit";
   repo = "WhatsTraining";
-  rev = "12.0.0";
-  asset = "WhatsTraining-12.0.0.zip";
-  sha256 = "04z8z5jpcfbny6bw7lb7ymlkp7sjn60nwqms3aiahnbfr37z23xp";
+  rev = "12.1.0";
+  asset = "WhatsTraining-12.1.0.zip";
+  sha256 = "1z1mmwg2kr9f8cf2wxphzgrzjlw96b954026wqipkv4dalkgjzjd";
   subdir = "WhatsTraining";
 }
