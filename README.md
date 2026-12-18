@@ -23,6 +23,16 @@ standalone Home Manager configuration:
 {
   description = "Home Manager configuration";
 
+  # Optionally use the cache, served from GitHub Pages:
+  nixConfig = {
+    extra-substituters = [
+      "https://raccube.github.io/nix-warcraft"
+    ];
+    extra-trusted-public-keys = [
+      "nix-warcraft-1:PHbzAEWdGdUxlAyMqTXFDUC8Bs13TqDwZmZahjDQ5iI="
+    ];
+  }
+
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     home-manager.url = "github:nix-community/home-manager";
