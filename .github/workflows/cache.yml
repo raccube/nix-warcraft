@@ -1,0 +1,76 @@
+name: Publish Nix binary cache
+
+on:
+  push:
+    branches: [amirdrassil]
+  # The updater pushes with GITHUB_TOKEN, which skips push workflows.
+  workflow_run:
+    workflows: [Update WoW addons]
+    branches: [amirdrassil]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  cache:
+    if: >-
+      github.ref == 'refs/heads/amirdrassil' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # The updater's commit is newer than its workflow's starting SHA.
+          ref: amirdrassil
+          persist-credentials: false
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build all Linux x86_64 packages
+        run: |
+          nix eval --no-update-lock-file --raw .#packages.x86_64-linux \
+            --apply 'pkgs: builtins.concatStringsSep "\n" (builtins.attrNames pkgs)' > "$RUNNER_TEMP/packages.txt"
+          mapfile -t packages < "$RUNNER_TEMP/packages.txt"
+          nix build --no-update-lock-file --no-link --print-out-paths \
+            "${packages[@]/#/.#}" > "$RUNNER_TEMP/paths.txt"
+
+      - name: Sign and verify the cache
+        env:
+          NIX_CACHE_PRIVATE_KEY: ${{ secrets.NIX_CACHE_PRIVATE_KEY }}
+        run: |
+          : "${NIX_CACHE_PRIVATE_KEY:?Set the NIX_CACHE_PRIVATE_KEY repository secret}"
+          key=$(mktemp)
+          trap 'rm -f "$key"' EXIT
+          printf '%s\n' "$NIX_CACHE_PRIVATE_KEY" > "$key"
+          unset NIX_CACHE_PRIVATE_KEY
+          mapfile -t paths < "$RUNNER_TEMP/paths.txt"
+          cache="file://$RUNNER_TEMP/site"
+          nix copy --to "$cache?compression=zstd&secret-key=$key" "${paths[@]}"
+          nix key convert-secret-to-public < "$key" > "$RUNNER_TEMP/site/public-key"
+          nix store verify --store "$cache" --all --sigs-needed 1 \
+            --option trusted-public-keys "$(cat "$RUNNER_TEMP/site/public-key")"
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: cache
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
