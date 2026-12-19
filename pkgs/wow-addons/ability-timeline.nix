@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "AbilityTimeline";
   owner = "Jods-GH";
   repo = "AbilityTimeline";
-  rev = "v1.0.3";
-  asset = "AbilityTimeline-v1.0.3.zip";
-  sha256 = "0cgh2z5rxdcfkqyly5sc961kvdzcrxc6i7alq6g7lq76xcfcs9py";
+  rev = "v1.0.4";
+  asset = "AbilityTimeline-v1.0.4.zip";
+  sha256 = "13gqmdvcw4acw6yx4vk00lhk7gh2irm8kwhzjfg5rs129p3s4dba";
   subdir = "AbilityTimeline";
 }
