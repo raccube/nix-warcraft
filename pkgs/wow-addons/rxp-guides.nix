@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "RXPGuides";
   owner = "RestedXP";
   repo = "RXPGuides";
-  rev = "v4.11.44";
-  asset = "RXPGuides-v4.11.44.zip";
-  sha256 = "1r25qivmzvgi8qi4h1jq465gaxpwxsh0mlgxvi616sdfn7gzjrxc";
+  rev = "v4.11.45";
+  asset = "RXPGuides-v4.11.45.zip";
+  sha256 = "0lb1wzs913yl1bhw53k8li5z5zylg966kzysqr9qq74fxaz50rd3";
   subdir = "RXPGuides";
 }
