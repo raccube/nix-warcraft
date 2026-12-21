@@ -55,12 +55,6 @@
           ;;
       esac
 
-      notify_failure() {
-        if command -v notify-send >/dev/null 2>&1; then
-          notify-send --app-name="World of Warcraft" --app-icon=wow --urgency=critical "WoW WTF sync failed" "$1"
-        fi
-      }
-
       sync_version() {
         version="$1"
         WTF_DIR="$2"
@@ -96,7 +90,7 @@
         fi
         if [ "$remote_branch_exists" = true ]; then
           if ! git rebase --autostash origin/${cfg.wtfSync.branch}; then
-            notify_failure "A merge conflict needs resolving in $WTF_DIR. Run wow-wtf-resolve."
+            notify-send --app-name="World of Warcraft $version" --app-icon=com.blizzard.worldofwarcraft --urgency=critical -c transfer.error "WoW WTF conflict resolution failed" "A merge conflict needs resolving for World of Warcraft $version."
             return 1
           fi
         fi
@@ -124,7 +118,7 @@
     text = ''
       notify_failure() {
         if command -v notify-send >/dev/null 2>&1; then
-          notify-send --app-name="World of Warcraft" --app-icon=wow --urgency=critical "WoW WTF conflict resolution failed" "$1"
+          notify-send --app-name="World of Warcraft" --app-icon=com.blizzard.worldofwarcraft --urgency=critical "WoW WTF conflict resolution failed" "$1"
         fi
       }
 
