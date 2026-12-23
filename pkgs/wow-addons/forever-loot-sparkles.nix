@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "ForeverLootSparkles";
   owner = "svengabr";
   repo = "ForeverLootSparkles";
-  rev = "v2.2.0";
-  asset = "ForeverLootSparkles-v2.2.0-forever.zip";
-  sha256 = "1v3s8fn7yvfhm7mhlkl1x0dzx0kymkqphrjhzmmhriy11dmy8imm";
+  rev = "v2.3.0";
+  asset = "ForeverLootSparkles-v2.3.0-forever.zip";
+  sha256 = "1ya0fdc60lmg7bsw1pd0kk09a5rjkjj0n563k2ldhw2amv818qj5";
   subdir = "ForeverLootSparkles";
 }

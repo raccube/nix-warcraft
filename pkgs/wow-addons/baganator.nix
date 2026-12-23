@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "Baganator";
-  version = "877";
+  version = "878";
   curseforgeProjectId = 914482;
-  url = "https://edge.forgecdn.net/files/10469/523/Baganator-877.zip";
-  sha256 = "0m8yksxwdch6zlffi6phrj6yh7gcrzih2l5y7bnip8jqd29g2c8p";
+  url = "https://edge.forgecdn.net/files/10537/166/Baganator-878.zip";
+  sha256 = "18fbs47ljna3sfy5hw8a56d6p15hnsxg8nffy3jlvlr430ds3w45";
 }
