@@ -1,8 +1,8 @@
 {zipAddon, ...}:
 zipAddon {
   name = "Auctionator";
-  version = "360";
+  version = "361";
   curseforgeProjectId = 6124;
-  url = "https://edge.forgecdn.net/files/10356/71/Auctionator-360.zip";
-  sha256 = "1r9s214mdl2ngszpv1dhpddphagrp2hnnj2wvj691dax4bw4d5ra";
+  url = "https://edge.forgecdn.net/files/10609/357/Auctionator-361.zip";
+  sha256 = "0hmw9f07jhjp7kb7bw4n0nw60nw36lzgg42jamjm132rqyazdp9p";
 }
