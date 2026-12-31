@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "YUI-Dialogue";
   owner = "Peterodox";
   repo = "YUI-Dialogue";
-  rev = "v1.0.7-e";
-  asset = "DialogueUI-1.0.7-e.zip";
-  sha256 = "0nr7lxs2052zrgjwlarqdskvy23wr26kyg0havpslqn64n1lmjaw";
+  rev = "v1.0.7-f";
+  asset = "DialogueUI-1.0.7-f.zip";
+  sha256 = "1ws0ma9vak442qbxcsb08jb1f8glgc1fbqsz2s3dshwp7akzgx1j";
   subdir = "DialogueUI";
 }
