@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "Narcissus";
   owner = "Peterodox";
   repo = "Narcissus";
-  rev = "v1.8.8";
-  asset = "Narcissus-1.8.8.zip";
-  sha256 = "0i6zxasar4sfvvnqazaxabjll3fvyrg5kb6nzwim0xwwylxsm4ig";
+  rev = "v1.8.8-b";
+  asset = "Narcissus-1.8.8-b.zip";
+  sha256 = "12r3vhyawkgi6d7whbzbwd9csxvk4mnxj6p127hl23lgbix8d81b";
   subdir = "Narcissus";
 }
