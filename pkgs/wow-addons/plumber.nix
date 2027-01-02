@@ -3,8 +3,8 @@ githubReleaseAddon {
   name = "Plumber";
   owner = "Peterodox";
   repo = "Plumber";
-  rev = "v1.9.8";
-  asset = "Plumber-1.9.8.zip";
-  sha256 = "158pbvah2anyz2g2djb3dd055s8mdyqqcv3k6n3az1knm6x2nc1i";
+  rev = "v1.9.8-b";
+  asset = "Plumber-1.9.8-b.zip";
+  sha256 = "1m9qnl73md2ipijac1wk6s9c6ykgjabdxbh3jk13j4gdp62b16j1";
   subdir = "Plumber";
 }
